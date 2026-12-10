@@ -1,17 +1,15 @@
-# Hi there, I'm Vaibhav Thorat! 👋
+# Hi, I'm Vaibhav Thorat 👋
 
-### 📊 Data Analyst | Business Analyst | Financial Analyst
+### Data Analyst with a finance background | Pune, India
 
-I'm passionate about transforming raw data into meaningful insights that drive better business decisions.
+I turn messy financial and business data into dashboards and decisions. Before moving into data analytics, I worked in financial analysis at Haitong Securities and due diligence at KPMG, so I'm as comfortable reading a P&L as I am writing a SQL window function.
 
-With a background in financial analysis and project-based experience in **Excel, SQL, Power BI, and Python**, I enjoy exploring data, identifying trends, building interactive dashboards, and solving business problems through data-driven analysis.
+🔎 **Open to:** Data Analyst · Business Analyst · Financial Analyst roles
 
-🚀 **Currently exploring opportunities in:**
-- Data Analyst
-- Business Analyst
-- Financial Analyst
+---
 
-### 🛠️ Technical Skills
+### 🛠️ Tech Stack
+
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -22,68 +20,74 @@ With a background in financial analysis and project-based experience in **Excel,
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**Languages & Data Analysis**
-- Python (Pandas, NumPy) for the 
-- SQL (Joins, CTEs, Subqueries, Window Functions)
+- **SQL:** Joins, CTEs, subqueries, window functions
+- **Power BI:** DAX, Power Query, data modelling, ETL
+- **Excel:** Pivot Tables and charts, Power Query, Power Pivot, XLOOKUP / INDEX-MATCH
+- **Python:** Pandas and NumPy for data cleaning and EDA; Matplotlib and Seaborn for visualization
+- **Analysis:** trend analysis, financial and business analysis, data storytelling
 
-**Data Visualization & BI**
-- Power BI (DAX, Power Query, Data Modelling, ETL)
-- Matplotlib & Seaborn
-
-**Microsoft Excel**
-- Pivot Tables & Charts
-- Power Query & Power Pivot
-- Lookup Functions
-
-**Analytical Skills**
-- Exploratory Data Analysis (EDA)
-- Data Cleaning & Transformation
-- Trend Analysis
-- Financial & Business Analysis
-- Data Visualization & Storytelling
+---
 
 ### 📂 Featured Projects
 
-**1. Business Insights Dashboard – AtliQ Hardware**
-- Developed an interactive Power BI dashboard across key business functions.
-- Integrated 1M+ records from MySQL and Excel.
-- Created KPIs, visualizations, and drill-down reports to analyse business performance.
+#### 1. Business Insights Dashboard: AtliQ Hardware
+*Power BI · SQL · DAX · Codebasics project*
+- **Question:** How is the business performing across its key functions?
+- **Scale:** 1M+ records integrated from MySQL and Excel
+- **What I built:** KPIs, interactive visuals and drill-down reports
+- **Key insight:** [add your headline finding here]
+- 🔗 [Repo](YOUR-REPO-LINK) · [Dashboard](YOUR-DASHBOARD-LINK)
 
-**2. Credit Card Customer Analysis Dashboard**
-- Analysed spending patterns of 4,000 customers across 5 cities.
-- Developed a 5-page Power BI dashboard.
-- Identified customer segments and generated actionable business recommendations.
+#### 2. Credit Card Customer Analysis Dashboard
+*Power BI · Codebasics project*
+- **Question:** Who are the customers, and what drives their spending?
+- **Scale:** 4,000 customers across 5 cities, in a 5-page dashboard
+- **What I built:** Customer segmentation with business recommendations
+- **Key insight:** [add your headline finding here]
+- 🔗 [Repo](YOUR-REPO-LINK) · [Dashboard](YOUR-DASHBOARD-LINK)
 
-**3. Profit & Loss (P&L) Report – AtliQ Hardware**
-- Created a comprehensive P&L report using Excel.
-- Used Pivot Tables, Power Query, and Power Pivot.
-- Automated data cleaning and transformation to create a refreshable data model.
+#### 3. Profit & Loss Report: AtliQ Hardware
+*Excel · Pivot Tables · Power Query · Power Pivot · Codebasics project*
+- **Question:** Where does profit come from, and how can the report be refreshed without manual work?
+- **What I built:** A refreshable P&L data model, with data cleaning and transformation automated in Power Query
+- **Key insight:** [add your headline finding here]
+- 🔗 [Repo](YOUR-REPO-LINK)
 
-### 💼 Professional Background
+<!--
+#### 4. [Your original project, e.g. an analysis of listed-company financials]
+*Python · SQL · Power BI*
+- **Question:**
+- **Data source:**
+- **Key insight:**
+- 🔗 [Repo](YOUR-REPO-LINK)
+-->
 
-- **Financial Analyst – Haitong Securities India Pvt. Ltd.**  
-  Worked on financial databases, Excel-based analysis, forecasting, and client-ready research reports.
+---
 
-- **Analyst – KPMG**  
-  Conducted counterparty due diligence, data validation, multi-source research, and risk assessment.
+### 💼 Experience
+
+**Financial Analyst, Haitong Securities India Pvt. Ltd.** · Jan 2025 – Jan 2026
+- Built and maintained financial databases covering 16 companies
+- Developed Excel-based analysis and forecasting models
+- Produced client-ready research reports
+
+**Analyst (Counterparty Due Diligence), KPMG Assurance and Consulting Pvt. Ltd.** · Mar 2024 – Jun 2024
+- Conducted counterparty due diligence with multi-source research and data validation
+- Assessed counterparty risk
+
+---
 
 ### 🎓 Education & Certifications
 
-- MBA (Finance) – Indira School of Business Studies, Pune
-- B.A. (Economics) – Symbiosis College of Arts and Commerce, Pune
-- Data Analytics Bootcamp 5.0 – CodeBasics
-
-### 📫 Let's Connect!
-
-I'm always interested in connecting with professionals, collaborating on analytical projects, and exploring new opportunities.
-
-- 📧 Email: vaibhavthorat0242@gmail.com
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/vaibhav-thorat-4b1034159)
-- 💻 GitHub: [Explore my repositories](https://github.com/Iam-vaibhav)
-
----
-If you're hiring or know of an opportunity where my skills could be a good fit, feel free to connect!
+- **MBA (Finance)**, Indira School of Business Studies, Pune · 2022–2024
+- **B.A. (Economics)**, Symbiosis College of Arts and Commerce, Pune · 2017–2020
+- **Data Analytics Bootcamp 5.0**, Codebasics · 2026
 
 ---
 
-⭐ *Thanks for visiting my profile! Feel free to explore my projects and repositories.*
+### 📫 Let's Connect
+
+If you're hiring for a data or finance analytics role, or want to collaborate on an analytical project, I'd love to hear from you.
+
+- 📧 [vaibhavthorat0242@gmail.com](mailto:vaibhavthorat0242@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/vaibhav-thorat-4b1034159)
