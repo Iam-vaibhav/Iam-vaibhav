@@ -1,6 +1,6 @@
 # Hi there, I'm Vaibhav Thorat! 👋
 
-### 📊 Aspiring Data Analyst | Business Analyst | Financial Analyst
+### 📊 Data Analyst | Business Analyst | Financial Analyst
 
 I'm passionate about transforming raw data into meaningful insights that drive better business decisions.
 
