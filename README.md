@@ -85,5 +85,5 @@ I turn messy financial and business data into dashboards and decisions. Before m
 
 If you're hiring for a data or finance analytics role, or want to collaborate on an analytical project, I'd love to hear from you.
 
-- 📧 [vaibhavthorat0242@gmail.com](mailto:vaibhavthorat0242@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/vaibhav-thorat-4b1034159)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavthorat0242@gmail.com)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav-thorat-4b1034159)
