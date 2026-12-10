@@ -69,8 +69,8 @@ With a background in financial analysis and project-based experience in **Excel,
 I'm always interested in connecting with professionals, collaborating on analytical projects, and exploring new opportunities.
 
 - 📧 Email: vaibhavthorat0242@gmail.com
-- 💼 LinkedIn: [Connect with me]((https://www.linkedin.com/in/vaibhav-thorat-4b1034159))
-- 💻 GitHub: [Explore my repositories]((https://github.com/Iam-vaibhav))
+- 💼 LinkedIn: [Connect with me]([https://www.linkedin.com/in/vaibhav-thorat-4b1034159])
+- 💻 GitHub: [Explore my repositories]([https://github.com/Iam-vaibhav])
 
 ---
 If you're hiring or know of an opportunity where my skills could be a good fit, feel free to connect!
