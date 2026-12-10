@@ -31,26 +31,23 @@ I turn messy financial and business data into dashboards and decisions. Before m
 ### 📂 Featured Projects
 
 #### 1. Business Insights Dashboard: AtliQ Hardware
-*Power BI · SQL · DAX · Codebasics project*
-- **Question:** How is the business performing across its key functions?
-- **Scale:** 1M+ records integrated from MySQL and Excel
-- **What I built:** KPIs, interactive visuals and drill-down reports
-- **Key insight:** [add your headline finding here]
+*Power BI · SQL · DAX*
+- Developed an interactive, multi-page Power BI dashboard for AtliQ Hardware across key business functions, including Sales, Finance, Supply Chain, Executive, and Marketing, enabling sales trend analysis and data-driven decision-making.
+- Integrated over 1 million records from MySQL and Excel, performing data transformation and modelling to create a unified analytical dataset.
+- Developed interactive visualizations, KPI cards, and drill-down reports to monitor business performance, analyse sales trends, and support data-driven decision-making.
+
 - 🔗 [Repo](YOUR-REPO-LINK) · [Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZTRjMzNiMmQtYmEyMC00NTNkLTkwNmUtMjg3ZTdkNTA4OWFiIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=df61140449d58a678d45)
 
 #### 2. Credit Card Customer Analysis Dashboard
-*Power BI · Codebasics project*
-- **Question:** Who are the customers, and what drives their spending?
-- **Scale:** 4,000 customers across 5 cities, in a 5-page dashboard
-- **What I built:** Customer segmentation with business recommendations
-- **Key insight:** [add your headline finding here]
+*Power BI*
+- Analysed spending data of 4,000 customers across 5 cities and built an interactive 5-page Power BI dashboard around an income utilisation metric.
+- Identified three target segments, including Salaried IT employees in metro cities (about 61% of income spent, versus 43% overall), and recommended card features for each, such as bill and electronics cashback and a low-fee card for 21-24-year-olds.
 - 🔗 [Repo](YOUR-REPO-LINK) · [Dashboard](https://app.powerbi.com/groups/me/reports/50bfc48a-05ad-4695-ab25-81bfdd978b2d/e83eca46a2b54fb485ca?experience=power-bi)
 
 #### 3. Profit & Loss Report: AtliQ Hardware
-*Excel · Pivot Tables · Power Query · Power Pivot · Codebasics project*
-- **Question:** Where does profit come from, and how can the report be refreshed without manual work?
-- **What I built:** A refreshable P&L data model, with data cleaning and transformation automated in Power Query
-- **Key insight:** [add your headline finding here]
+*Excel · Pivot Tables · Power Query · Power Pivot*
+- Generated an extensive Profit and Loss (P&L) report for AtliQ Hardware in the fiscal year 2022, utilizing advanced Excel features such as Pivot Tables and DAX for in-depth analysis
+- Automated data cleaning and transformation with Power Query, producing a reusable, refreshable data model.
 - 🔗 [Repo](YOUR-REPO-LINK)
 
 <!--
