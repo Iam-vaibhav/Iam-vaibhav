@@ -36,7 +36,7 @@ I turn messy financial and business data into dashboards and decisions. Before m
 - **Scale:** 1M+ records integrated from MySQL and Excel
 - **What I built:** KPIs, interactive visuals and drill-down reports
 - **Key insight:** [add your headline finding here]
-- 🔗 [Repo](YOUR-REPO-LINK) · [Dashboard](YOUR-DASHBOARD-LINK)
+- 🔗 [Repo](YOUR-REPO-LINK) · [Dashboard]([YOUR-DASHBOARD-LINK](https://app.powerbi.com/view?r=eyJrIjoiZTRjMzNiMmQtYmEyMC00NTNkLTkwNmUtMjg3ZTdkNTA4OWFiIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9&pageName=df61140449d58a678d45))
 
 #### 2. Credit Card Customer Analysis Dashboard
 *Power BI · Codebasics project*
@@ -44,7 +44,7 @@ I turn messy financial and business data into dashboards and decisions. Before m
 - **Scale:** 4,000 customers across 5 cities, in a 5-page dashboard
 - **What I built:** Customer segmentation with business recommendations
 - **Key insight:** [add your headline finding here]
-- 🔗 [Repo](YOUR-REPO-LINK) · [Dashboard](YOUR-DASHBOARD-LINK)
+- 🔗 [Repo](YOUR-REPO-LINK) · [Dashboard]([YOUR-DASHBOARD-LINK](https://app.powerbi.com/groups/me/reports/50bfc48a-05ad-4695-ab25-81bfdd978b2d/e83eca46a2b54fb485ca?experience=power-bi))
 
 #### 3. Profit & Loss Report: AtliQ Hardware
 *Excel · Pivot Tables · Power Query · Power Pivot · Codebasics project*
